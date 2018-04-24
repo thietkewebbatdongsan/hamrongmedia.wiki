@@ -22,7 +22,7 @@ Cam kết với khách hàng:
 - Cam kết về chi phí thiết kế website hợp lý.
 - Cam kết về bảo hành, bảo trì website cho khách hàng khi có yêu cầu.
 - Cam kết chỉ thiết kế website chất lượng, hoàn tiền cho khách hàng nếu không nhận lại được giá trị tương xứng.
-
+![https://thietkewebbatdongsan.org/wp-content/uploads/2018/04/5-sai-lam-website-bat-dong-san.png](thiết kế website tại thanh hóa)
 Bạn đang có nhu cầu **thiết kế website tại Thanh Hóa** với giá rẻ chuyên nghiệp hãy đến với HRM công ty làm web uy tín hàng đầu trên toàn quốc.
 Mọi thắc mắc hay cần hỗ trợ hãy liên hệ với chúng tôi để được tư vấn miễn phí 24/24
 CÔNG TY HÀM RỒNG MEDIA
